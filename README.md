@@ -18,5 +18,5 @@ how a machine says it is dying — and the second half turns the shutdown into
 a bequest instead of a goodbye: the agent spent its last compute memorising
 one human sound. The final word, "laugh", flips the cold technical opening
 into something warm and human, so the line lands as a small full life arc
-rather than a flat farewell. One admission, no filler, 90 characters, and it
+rather than a flat farewell. One admission, no filler, 88 characters, and it
 never explains its own sadness — it lets the reader feel it.
